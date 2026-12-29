@@ -7,7 +7,7 @@
 - **[mve](https://github.com/wy2010344/mve)** — 信号驱动 UI 框架（独立实现）：最小响应式核心 + 批量更新 + DOM 渲染 + 函数式组件模型；配套 50+ 交互 demo
 - **[better-react](https://github.com/wy2010344/better-react)** — React 式更新 UI 框架（独立实现）：函数式、无 JSX，组件级重渲染
 - **唯一复用层**：[wy-helper](https://github.com/wy2010344/wy-helper)（单仓两包：`wy-helper` / `wy-dom-helper`。纯工具库，无框架语义）
-- **[js-reactivity-benchmark](https://github.com/wy2010344/js-reactivity-benchmark)** — 在公开 reactivity benchmark 中接入 mve 信号实现（`src/frameworks/mveSignals.ts`），与 Solid / Vue / Preact Signals 等 18 个实现同台
+- **[js-reactivity-benchmark](https://github.com/wy2010344/js-reactivity-benchmark)** — 公开 reactivity benchmark 的 fork：新增 mve 适配器（`src/frameworks/mveSignals.ts`），基准覆盖 Solid / Vue / Preact Signals 等 18 个实现；单跑实测数据见仓库 README
 
 ## 跨语言移植（mve）
 
